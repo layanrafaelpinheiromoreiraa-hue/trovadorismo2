@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estudo sobre o Trovadorismo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f9fc;
+      color: #333;
+    }
+    header {
+      background-color: #5b4b8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #453c73;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav button {
+      background-color: #453c73;
+      border: none;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      flex-grow: 1;
+      max-width: 180px;
+      transition: background-color 0.3s;
+    }
+    nav button:hover,
+    nav button.active {
+      background-color: #6a5e9c;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    h2 {
+      color: #4b367c;
+    }
+    p {
+      line-height: 1.6;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .hidden {
+      display: none;
+    }
+    footer {
+      text-align: center;
+      color: #777;
+      margin: 40px 0 20px;
+      font-size: 14px;
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav button {
+        max-width: 100%;
+        flex-grow: 1 0 100%;
+      }
+      section {
+        margin: 20px 10px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Estudo sobre o Trovadorismo</h1>
+  <p>Explore os principais conceitos, origem, características e recursos sobre o trovadorismo.</p>
+</header>
+
+<nav>
+  <button class="active" data-tab="tab1">O que é Trovadorismo?</button>
+  <button data-tab="tab2">Origem</button>
+  <button data-tab="tab3">Temas e Características</button>
+  <button data-tab="tab4">Formas Poéticas</button>
+  <button data-tab="tab5">Representação e Influência</button>
+  <button data-tab="tab6">Recursos para Estudo</button>
+</nav>
+
+<section id="tab1">
+  <h2>O que é Trovadorismo?</h2>
+  <p>O trovadorismo foi o primeiro movimento literário da literatura portuguesa, surgido na Idade Média, por volta do século XII. Foi marcado pela produção poética feita por trovadores, que eram músicos e poetas que cantavam suas canções acompanhados por instrumentos.</p>
+  <p>As obras do trovadorismo destacam temas como o amor cortês, a natureza, e os valores da época. É um período importante para a formação da literatura e cultura portuguesas.</p>
+  <p><strong>Características principais:</strong></p>
+  <ul>
+    <li>Uso de formas poéticas específicas, principalmente as cantigas.</li>
+    <li>Expressão do amor idealizado e às vezes impossível.</li>
+    <li>Forma oral e musical.</li>
+  </ul>
+</section>
+
+<section id="tab2" class="hidden">
+  <h2>Origem do Trovadorismo</h2>
+  <p>O trovadorismo tem suas raízes no sul da França, na região da Provença, onde surgiram os primeiros trovadores que cantavam em língua occitana. Esse movimento se espalhou para a Península Ibérica, influenciando a literatura portuguesa e galega.</p>
+  <p>Na Europa medieval, o contexto social e cultural era marcado pelo sistema feudal, pela valorização da nobreza e pela influência da Igreja. O trovadorismo refletia esses valores através da poesia e da música.</p>
+  <p><strong>Linha do tempo resumida:</strong></p>
+  <ul>
+    <li>Século XII: Surgimento na Provença.</li>
+    <li>Séc. XII e XIII: Disseminação para Portugal e Espanha.</li>
+    <li>Séc. XIV: Declínio com o surgimento de outras formas literárias.</li>
+  </ul>
+</section>
+
+<section id="tab3" class="hidden">
+  <h2>Temas e Características</h2>
+  <p>Os principais temas do trovadorismo incluem:</p>
+  <ul>
+    <li><strong>Amor cortês:</strong> Amor idealizado, muitas vezes não correspondido, com uma dama venerada à distância.</li>
+    <li><strong>Louvor:</strong> Exaltação da mulher amada, ou também de mecenas importantes.</li>
+    <li><strong>Críticas sociais e religiosas:</strong> Presente principalmente nas cantigas de escárnio e maldizer, que satirizavam comportamentos e instituições.</li>
+  </ul>
+  <p>As cantigas podem ser divididas em:</p>
+  <ul>
+    <li><strong>Cantiga de amigo:</strong> Poema feminino em que a voz lírica fala sobre amor e saudade.</li>
+    <li><strong>Cantiga de amor:</strong> Poema masculino, caracterizado pelo sofrimento do amor não correspondido.</li>
+    <li><strong>Cantigas de escárnio e maldizer:</strong> Poemas satíricos e irônicos.</li>
+  </ul>
+  <p>Exemplo de trecho famoso:</p>
+  <blockquote>
+    "Ondas do mar de Vigo,<br />
+    se vistes meu amigo?<br />
+    E ai Deus, se verra cedo!"
+  </blockquote>
+  <p>(Cantiga de amigo de Martín Codax)</p>
+</section>
+
+<section id="tab4" class="hidden">
+  <h2>Formas Poéticas</h2>
+  <p>O trovadorismo utilizava principalmente as cantigas, que eram formas poéticas musicais:</p>
+  <ul>
+    <li><strong>Cantiga de Amor:</strong> Expressa o amor no ponto de vista masculino, geralmente sofrido e idealizado.</li>
+    <li><strong>Cantiga de Amigo:</strong> Apresenta o amor do ponto de vista feminino e é geralmente mais lírica e sentimental.</li>
+    <li><strong>Cantigas de Escárnio e Maldizer:</strong> Têm caráter satírico, ironizando pessoas, comportamento ou instituições.</li>
+  </ul>
+  <p>Essas formas poéticas geralmente têm estrutura fixa, rima e repetição, acompanhadas por música.</p>
+</section>
+
+<section id="tab5" class="hidden">
+  <h2>Representação e Influência</h2>
+  <p>O trovadorismo é visto hoje como o início da literatura em língua portuguesa e uma importante manifestação cultural da Idade Média.</p>
+  <p>Influiu em movimentos posteriores, como o Humanismo e a literatura renascentista, especialmente pela valorização do lirismo e da forma poética.</p>
+  <p>Além da literatura, o trovadorismo influenciou a música medieval e permanece presente no estudo da história cultural e linguística de Portugal e outros países da península Ibérica.</p>
+  <p>Para aprofundar, veja documentários e leituras recomendadas na aba "Recursos para Estudo".</p>
+</section>
+
+<section id="tab6" class="hidden">
+  <h2>Recursos para Estudo</h2>
+  <p>Aqui você encontra materiais para aprofundar seu conhecimento:</p>
+  <ul>
+    <li><a href="https://www.dominiopublico.gov.br" target="_blank" rel="noopener">Textos e poemas do Trovadorismo na Biblioteca Digital do Domínio Público</a></li>
+    <li><a href="https://www.youtube.com/results?search_query=trovadorismo" target="_blank" rel="noopener">Vídeos educativos sobre Trovadorismo no YouTube</a></li>
+    <li><a href="https://www.todamateria.com.br/trovadorismo/" target="_blank" rel="noopener">Artigo detalhado com exercícios - Toda Matéria</a></li>
+  </ul>
+  <p><strong>Exercícios para fixação:</strong></p>
+  <ol>
+    <li>Identifique as diferenças entre cantiga de amor e cantiga de amigo.</li>
+    <li>Explique o conceito de amor cortês.</li>
+    <li>Liste três características do trovadorismo.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>Site criado para fins de estudo sobre o Trovadorismo - 2024</p>
+</footer>
+
+<script>
+  // Script para trocar o conteúdo das abas
+  const buttons = document.querySelectorAll('nav button');
+  const sections = document.querySelectorAll('section');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      // Remove active de todos
+      buttons.forEach(b => b.classList.remove('active'));
+      // Oculta todas as seções
+      sections.forEach(section => section.classList.add('hidden'));
+
+      // Adiciona active no botão clicado
+      button.classList.add('active');
+      // Mostra a seção correspondente
+      const tab = button.getAttribute('data-tab');
+      document.getElementById(tab).classList.remove('hidden');
+    });
+  });
+</script>
+
+</body>
+</html>
